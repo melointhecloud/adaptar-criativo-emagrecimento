@@ -1,0 +1,7 @@
+# Um termo por linha (palavra inteira, case-insensitive). Linhas com # são ignoradas.
+# Prefixo "re:" = expressão regular. Fonte: seção "Proibido" de oferta.md.
+garantido
+100% de resultado
+substitui remédio
+curar
+cura

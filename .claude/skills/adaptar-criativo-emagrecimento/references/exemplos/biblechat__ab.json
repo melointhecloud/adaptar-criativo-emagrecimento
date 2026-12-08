@@ -1,0 +1,402 @@
+{
+ "meta": {
+  "titulo": "Bible Chat adaptado para o Segredo da Insulina",
+  "origem": "Bible Chat",
+  "criativo": "criativo1"
+ },
+ "diagnostico": {
+  "fatia": "mulher ~40+, casada 22 anos, traída pelo marido com a irmã mais nova, cuida de todo mundo",
+  "dor": "humilhação e rejeição; no original vira raiva, na adaptação vira corpo que não reconhece",
+  "desejo": "voltar a ser ela mesma e sair de cabeça erguida; no original é paz",
+  "historia": "Festa de 40 anos da irmã, flagra do marido com ela; prima mentora chega de viagem e muda tudo em 6 semanas.",
+  "formato": "monólogo em 1ª pessoa, com diálogos entre aspas",
+  "nicho": {
+   "origem": "religião / espiritualidade (leitura bíblica devocional)",
+   "classificacao": "diferente",
+   "ponte_dor": "raiva e mágoa viram rejeição e corpo irreconhecível",
+   "ponte_desejo": "paz e perdão viram voltar a se sentir ela mesma e sair de cabeça erguida",
+   "blocos_dor": [
+    "B3",
+    "B5",
+    "B6",
+    "B7"
+   ],
+   "blocos_desejo": [
+    "B11",
+    "B12",
+    "B14"
+   ]
+  }
+ },
+ "termos_origem": [
+  "Bible Chat",
+  "Bíblia",
+  "versículo",
+  "versículos",
+  "Deus",
+  "Salmo",
+  "Romanos",
+  "Gênesis",
+  "capelã",
+  "oração",
+  "orava",
+  "palavra de Deus"
+ ],
+ "decisoes": [
+  {
+   "t": "A dor mudou de raiva para corpo",
+   "d": "A história inteira gira em torno de uma mulher traída que vive com raiva, e a solução do original cura a raiva. A nossa solução cura o corpo. Para o mecanismo da insulina fazer sentido, a dor tinha que ser o corpo. Reescrevi só as frases que carregam a raiva (marido, espelho, fechamento) e mantive os eventos.",
+   "alt": "Manter a raiva e só trocar solução e CTA. Descartada: a insulina não explica raiva, e a história ficaria incoerente.",
+   "risco": "Se o que faz esse criativo funcionar é justamente a raiva/humilhação, trocar pode enfraquecer.",
+   "blocos": "B3, B5, B6, B14",
+   "v": "A"
+  },
+  {
+   "t": "Tirei toda a camada religiosa",
+   "d": "Igreja, coral, pastora, capelã, Bíblia e versículos saíram. A família e a comunidade ficaram (tia, família que sabia). A prima passou de capelã para personal.",
+   "alt": "Deixar a igreja só como cenário, sem versículos. Descartada porque o mecanismo e a solução não conversam com ela.",
+   "risco": "Parte da identidade do criativo está no público evangélico. Sem isso a história pode ficar mais genérica.",
+   "blocos": "B5, B7, B8, B11",
+   "v": "A"
+  },
+  {
+   "t": "Mecanismo e solução nos mesmos pontos do original",
+   "d": "A prima já explicava o 'porquê' (B9) e depois o 'o que fazer' (B10). Mantive essa divisão: o texto literal da nossa oferta entrou exatamente onde o app era apresentado.",
+   "alt": "Juntar tudo num bloco só. Descartada: quebraria o ritmo do original (explica, objeta, responde, dá o passo).",
+   "risco": "B9 ficou longo (mecanismo, objeção e resposta). Pode pesar na leitura.",
+   "blocos": "B9, B10, B15",
+   "v": "A"
+  },
+  {
+   "t": "Gastei os 20% de folga em poucos lugares",
+   "d": "O texto pode crescer até 120%. Cresceu 14%. O aumento está no mecanismo (B9, +40), na solução (B10, +47), nas tentativas falhas (B7, +25) e no espelho (B6, +21). A progressão (B11) encolheu 20 palavras, porque os versículos eram mais longos que as sensações que os substituíram.",
+   "alt": "Usar a folga em mais cenas emocionais. Descartada: o original já tinha bastante.",
+   "risco": "Frases novas minhas ('cortei pão, janta, shake', 'a resposta cabia no liquidificador') podem não ser o que o copywriter quer como carta branca.",
+   "blocos": "B6, B7, B9, B10",
+   "v": "A"
+  },
+  {
+   "t": "Não mexi no gancho",
+   "d": "O gancho original ('prima me mostrou uma coisa, não foi advogado, não foi vingança') cria suspense e funciona com qualquer solução. Mudei só o sujeito cortado na transcrição.",
+   "alt": "Pôr 'segredo da insulina' no primeiro parágrafo, como nos vencedores. Descartada por ora, pra não mexer no que está dado como estrutura invisível.",
+   "risco": "Sem o nome do produto cedo, perde a convenção dos criativos que escalaram.",
+   "blocos": "B1",
+   "v": "AB"
+  },
+  {
+   "v": "B",
+   "t": "B mantém o universo da igreja",
+   "d": "Igreja, coral e pastora não tocam na solução, então ficam como no original. Mudam só os trechos que carregam a Bíblia, os versículos e a raiva.",
+   "alt": "Tirar toda a religião, como na A.",
+   "risco": "Para o público de saúde, igreja e coral podem soar de outro nicho.",
+   "blocos": "B5, B7, B9, B11"
+  },
+  {
+   "v": "B",
+   "t": "B segue o original frase a frase",
+   "d": "Cada frase do original tem um par na B, na mesma ordem. Só entram frases novas onde o esqueleto exige (por que a dieta falhou) e o mecanismo literal.",
+   "alt": "Reescrever livremente, como na A.",
+   "risco": "Fica mais próxima do original; pode parecer 'traduzida' e perder a cara nossa.",
+   "blocos": "B3, B6, B7, B9, B10, B11, B14"
+  },
+  {
+   "v": "B",
+   "t": "Mentora passa de capelã a enfermeira",
+   "d": "A troca mais curta que ainda dá credibilidade de saúde a quem repete a explicação da médica. O papel de quem 'acompanha no fim da vida' continua.",
+   "alt": "Personal, como na A e nos vencedores.",
+   "risco": "Enfermeira e 'uma médica me explicou' na mesma cena podem confundir.",
+   "blocos": "B8"
+  }
+ ],
+ "perguntas": [
+  "O que o narrador diz exatamente no início do vídeo? (a transcrição veio cortada e eu completei por dedução)",
+  "Gancho: colocar 'segredo da insulina' nas primeiras frases, como nos vencedores, ou manter o suspense do original?",
+  "Tom da dor: 'escondida nessas roupas largas' e 'eu tinha me largado' combinam com a marca, ou ficaram duros demais?",
+  "Seis semanas ou 21 dias? O original tem seis; nossa oferta fala em protocolo de 21 dias.",
+  "Detalhes que eu inventei (fotos de biquíni da irmã, calça fechando sem deitar na cama, foto de fundo no celular): mantém, troca ou corta?",
+  "Última frase: 'Parem de lutar contra o seu corpo' serve, ou prefere o estilo dos vencedores (frase de assinatura da história)?",
+  "A animação mostra a Bíblia ou o app? Se sim, preciso listar as trocas visuais também?",
+  "Quando o criativo é de nicho diferente, a versão B deve manter elementos do nicho de origem que não tocam na solução (ex.: igreja e coral), ou trocar por algo neutro?"
+ ],
+ "blocos": [
+  {
+   "id": "B1",
+   "funcao": "gancho",
+   "tipo": "adaptar",
+   "original": "Minha irmã mais nova por um ano inteiro. Eu descobri numa festa dentro da minha própria casa, ainda servi o bolo. Não foi um advogado que me ajudou, e não foi vingança. Foi uma coisa que a minha prima veio me mostrar depois de pegar a estrada naquela noite.",
+   "novo_A": "Meu marido dormiu com a minha irmã mais nova por um ano inteiro. Eu descobri numa festa dentro da minha própria casa, ainda servi o bolo. Não foi um advogado que me ajudou, e não foi vingança. Foi uma coisa que a minha prima veio me mostrar depois de pegar a estrada naquela noite.",
+   "porque_A": "Sujeito completado (a transcrição veio cortada). Hook preservado.",
+   "raciocinio_A": "O gancho é o que segura o espectador e promete algo ('uma coisa que a minha prima veio me mostrar'). Essa promessa funciona igual com a insulina, então não toquei. Só completei o sujeito que a transcrição cortou.",
+   "duvida_A": "O começo veio cortado (só 'Minha irmã mais nova por um ano inteiro'). Completei por dedução. Nossos vencedores põem 'segredo da insulina' nas primeiras frases; aqui não pus pra não mexer no gancho. Confere no vídeo e decide.",
+   "novo_B": "Meu marido dormiu com a minha irmã mais nova por um ano inteiro. Eu descobri numa festa dentro da minha própria casa, ainda servi o bolo. Não foi um advogado que me ajudou, e não foi vingança. Foi uma coisa que a minha prima veio me mostrar depois de pegar a estrada naquela noite.",
+   "porque_B": "Igual à A: só o sujeito completado.",
+   "raciocinio_B": "Gancho idêntico ao original nas duas versões.",
+   "duvida_B": "Mesma dúvida da A sobre o começo cortado."
+  },
+  {
+   "id": "B2",
+   "funcao": "contexto",
+   "tipo": "manter",
+   "original": "Meu nome é Viviane. Eu sou de Jaconês há vinte anos. Fiz a festa de quarenta anos da Patrícia, minha irmã, lá em casa pra trinta pessoas.",
+   "novo_A": "Meu nome é Viviane. Eu moro nessa cidade há vinte anos. Fiz a festa de quarenta anos da Patrícia, minha irmã, lá em casa pra trinta pessoas.",
+   "porque_A": "Só a cidade (ilegível na transcrição).",
+   "raciocinio_A": "Bloco de contexto sem relação com a solução. Mantido.",
+   "duvida_A": "A transcrição trouxe 'Jaconês' (provavelmente o nome de uma cidade). Escrevi 'nessa cidade' pra não inventar.",
+   "novo_B": "Meu nome é Viviane. Eu moro nessa cidade há vinte anos. Fiz a festa de quarenta anos da Patrícia, minha irmã, lá em casa pra trinta pessoas.",
+   "porque_B": "Só a cidade.",
+   "raciocinio_B": "Nada a adaptar.",
+   "duvida_B": "Nenhuma."
+  },
+  {
+   "id": "B3",
+   "funcao": "descoberta",
+   "tipo": "adaptar",
+   "original": "Fui buscar guardanapos, eu vi meu marido Renato atrás da porta do banheiro com a minha irmã. Ele falou: \"A Viviane tá sempre cansada, sempre com raiva. Nem encosta mais em mim. Você me faz sentir homem.\" Depois eu ouvi os dois se beijando.",
+   "novo_A": "Fui buscar guardanapos, eu vi meu marido Renato atrás da porta do banheiro com a minha irmã. Ele falou: \"A Viviane tá sempre cansada, sempre escondida nessas roupas largas. Nem deixa eu encostar nela. Você me faz sentir homem.\" Depois eu ouvi os dois se beijando.",
+   "porque_A": "Fala do marido: de 'raiva' pra 'escondida/roupas largas, não deixa encostar' (dor do corpo).",
+   "raciocinio_A": "A fala do marido é a ferida central. No original ela é 'cansada, com raiva, nem encosta em mim'. Mantive a estrutura da frase e troquei o motivo pelo corpo, que é a dor do nosso público (rejeitada, invisível).",
+   "duvida_A": "Mudou quem recusa: no original ela não encosta nele; na nova, ele não pode encostar nela. O sentido (rejeição íntima) é o mesmo, mas é uma mudança sutil. Aceita?",
+   "novo_B": "Fui buscar guardanapos, eu vi meu marido Renato atrás da porta do banheiro com a minha irmã. Ele falou: \"A Viviane tá sempre cansada, sempre se escondendo. Nem encosta mais em mim. Você me faz sentir homem.\" Depois eu ouvi os dois se beijando.",
+   "porque_B": "'com raiva' virou 'se escondendo'. 'Nem encosta mais em mim' fica literal.",
+   "raciocinio_B": "Bloco da dor. Troquei só a palavra que carrega a raiva e deixei o resto da fala do marido idêntico.",
+   "duvida_B": "'Se escondendo' basta como dor do corpo, ou precisa ser mais explícito? A usa 'roupas largas'."
+  },
+  {
+   "id": "B4",
+   "funcao": "reacao-silenciosa",
+   "tipo": "manter",
+   "original": "A gente tinha vinte e dois anos de casamento e a Patrícia era minha irmã. Havia quarenta. Eu não falei uma palavra. Acendi quarenta velinhas e passei mais três horas sorrindo, como se nada tivesse acontecido.",
+   "novo_A": "A gente tinha vinte e dois anos de casamento e a Patrícia era minha irmã. Ela tava fazendo quarenta anos. Eu não falei uma palavra. Acendi quarenta velinhas e passei mais três horas sorrindo, como se nada tivesse acontecido.",
+   "porque_A": "'Havia quarenta' (ilegível) virou 'Ela tava fazendo quarenta anos'.",
+   "raciocinio_A": "Cena de humilhação silenciosa (velinhas, sorrindo). É pura história, mantida.",
+   "duvida_A": "'Havia quarenta' no original é ininteligível. Interpretei como a idade da irmã, o que fecha com 'quarenta velinhas'.",
+   "novo_B": "A gente tinha vinte e dois anos de casamento e a Patrícia era minha irmã. Ela tava fazendo quarenta anos. Eu não falei uma palavra. Acendi quarenta velinhas e passei mais três horas sorrindo, como se nada tivesse acontecido.",
+   "porque_B": "Igual à A.",
+   "raciocinio_B": "Cena de humilhação, sem relação com a solução.",
+   "duvida_B": "'Havia quarenta' ilegível, mesma interpretação da A."
+  },
+  {
+   "id": "B5",
+   "funcao": "confronto",
+   "tipo": "adaptar",
+   "original": "Quando todo mundo foi embora, eu perguntei e ele nem tentou mentir. Falou que já fazia um ano e ainda mandou eu pensar na minha mãe e na igreja. Depois eu descobri que metade do coral já sabia e ninguém tinha me contado. Quando eu disse que ele tinha que escolher, ele foi morar com ela. Na saída, ainda falou: \"Você vive com raiva de tudo. Tava esperando o quê?\"",
+   "novo_A": "Quando todo mundo foi embora, eu perguntei e ele nem tentou mentir. Falou que já fazia um ano e ainda mandou eu pensar na minha mãe e na família. Depois eu descobri que metade da família já sabia e ninguém tinha me contado. Quando eu disse que ele tinha que escolher, ele foi morar com ela. Na saída, ainda falou: \"Você vive escondida de tudo, até de mim. Tava esperando o quê?\"",
+   "porque_A": "Igreja/coral viram família. Fala final: de 'raiva' pra 'escondida'.",
+   "raciocinio_A": "Troquei só o que dependia da igreja (igreja, coral) por família, mantendo a revelação de que todos sabiam. A fala final do marido segue a mesma lógica de acusação: 'vive com raiva de tudo' virou 'vive escondida de tudo, até de mim'.",
+   "duvida_A": "Perde o peso da traição ter acontecido 'dentro do coral'. A família cumpre a função, mas é mais genérica.",
+   "novo_B": "Quando todo mundo foi embora, eu perguntei e ele nem tentou mentir. Falou que já fazia um ano e ainda mandou eu pensar na minha mãe e na igreja. Depois eu descobri que metade do coral já sabia e ninguém tinha me contado. Quando eu disse que ele tinha que escolher, ele foi morar com ela. Na saída, ainda falou: \"Você vive escondida de tudo. Tava esperando o quê?\"",
+   "porque_B": "Igual ao original, exceto a fala final ('raiva de tudo' virou 'escondida de tudo').",
+   "raciocinio_B": "A igreja e o coral não tocam na solução, então ficam. Muda só a acusação final, que carrega a dor.",
+   "duvida_B": "Manter igreja e coral pode estranhar para o público de saúde? Na A eu tirei."
+  },
+  {
+   "id": "B6",
+   "funcao": "fundo-do-poco-espelho",
+   "tipo": "adaptar",
+   "original": "Naquela noite eu me olhei no espelho. Minha cara tava cansada, fechada de raiva. Fazia anos que eu não abria a minha Bíblia e quando eu orava, só reclamava da minha irmã. Ele tava certo numa coisa: eu vivia com raiva e não sabia por quê.",
+   "novo_A": "Naquela noite eu me olhei no espelho. Minha cara tava cansada, e o corpo era de uma mulher que eu nem reconhecia mais. Fazia anos que eu não tirava uma foto sem me esconder atrás de alguém e, quando eu me olhava, só reclamava de mim e me comparava com a minha irmã. Ele tava certo numa coisa: eu tinha me largado e não sabia por quê.",
+   "porque_A": "Dor central traduzida: raiva/Bíblia/oração viram corpo irreconhecível, foto, comparação com a irmã.",
+   "raciocinio_A": "É o momento em que a dor muda de natureza. O original diz que ela vivia com raiva e não sabia por quê (e a solução é espiritual). Aqui, ela se olha e não reconhece o corpo, e 'não sabia por quê' vira a pergunta que a insulina responde. É a ponte que faz o resto fechar.",
+   "duvida_A": "'Eu tinha me largado' é duro. Combina com o tom da marca? Também inventei 'me comparava com a minha irmã'.",
+   "novo_B": "Naquela noite eu me olhei no espelho. Minha cara tava cansada, e eu não me reconhecia no meu próprio corpo. Fazia anos que eu não abria o guarda-roupa sem chorar e quando eu me olhava, só reclamava de mim e da minha irmã. Ele tava certo numa coisa: eu tinha me escondido e não sabia por quê.",
+   "porque_B": "Mesmos passos do original (espelho, rosto, o que parou de fazer, 'ele tava certo'). Bíblia/oração viram guarda-roupa/espelho; raiva vira 'me escondi'.",
+   "raciocinio_B": "Bloco da dor central. Quatro frases na ordem do original; troquei só o que era religioso ou raiva.",
+   "duvida_B": "A frase do guarda-roupa é minha. No original é 'não abria a Bíblia'."
+  },
+  {
+   "id": "B7",
+   "funcao": "tentativas-falhas",
+   "tipo": "adaptar",
+   "original": "Procurei uma terapeuta pelo Zoom. Ficava a noite toda olhando o Facebook da minha irmã. Escrevi uma mensagem pra mandar pra família inteira e deixei salva. Procurei a esposa do pastor. Ela segurou as minhas mãos e falou: \"Não conta isso pra ninguém, minha filha. Não envergonha a igreja.\" Eu fiquei sentada no carro, no estacionamento da igreja. Não conseguia entrar.",
+   "novo_A": "Procurei uma nutricionista pelo Zoom. Ficava a noite toda olhando o Facebook da minha irmã, as fotos dela de biquíni. Escrevi uma mensagem pra mandar pra família inteira e deixei salva. Procurei a minha tia mais velha. Ela segurou as minhas mãos e falou: \"Não conta isso pra ninguém, minha filha. Não envergonha a família.\" Eu já tinha tentado de tudo: cortei pão, cortei janta, fiz shake, e o que eu perdia, voltava tudo. Eu fiquei sentada no carro, no estacionamento da academia. Não conseguia entrar.",
+   "porque_A": "Terapeuta vira nutricionista; pastora vira tia; igreja vira academia. Entra a tentativa falha (cortei pão, janta, shake, voltava tudo).",
+   "raciocinio_A": "Cada tentativa do original ganhou um equivalente do nosso mundo (terapeuta → nutricionista, pastora → tia, igreja → academia). Acrescentei a frase 'cortei pão, cortei janta, fiz shake, e o que eu perdia, voltava tudo' porque nosso esqueleto exige dizer o que ela tentou e por que falhou.",
+   "duvida_A": "A frase sobre cortar pão/janta/shake é minha, não existe no original. As fotos de biquíni da irmã também. É a carta branca criativa ou passou?",
+   "novo_B": "Procurei uma nutricionista pelo Zoom e segui tudo direitinho, mas nada mudava. Ficava a noite toda olhando o Facebook da minha irmã. Escrevi uma mensagem pra mandar pra família inteira e deixei salva. Procurei a esposa do pastor. Ela segurou as minhas mãos e falou: \"Não conta isso pra ninguém, minha filha. Não envergonha a igreja.\" Eu fiquei sentada no carro, no estacionamento da igreja. Não conseguia entrar.",
+   "porque_B": "Terapeuta virou nutricionista, com 'segui tudo e nada mudava'. O resto é igual, inclusive pastora e igreja.",
+   "raciocinio_B": "A nutricionista faz o papel da tentativa que falhou. Só acrescentei 'segui tudo direitinho, mas nada mudava', porque o esqueleto exige dizer por que falhou.",
+   "duvida_B": "Sem o 'cortei pão, janta, shake' da A. Basta?",
+   "mapa_A": [
+    [
+     "Procurei uma terapeuta pelo Zoom",
+     "Procurei uma nutricionista pelo Zoom",
+     "troca de profissional"
+    ],
+    [
+     "Facebook da minha irmã",
+     "+ 'as fotos dela de biquíni'",
+     "detalhe novo"
+    ],
+    [
+     "Mensagem pra família inteira, salva",
+     "igual",
+     "mantido (volta na semana 2)"
+    ],
+    [
+     "Esposa do pastor",
+     "Tia mais velha",
+     "'envergonha a igreja' → 'a família'"
+    ],
+    [
+     "(nada)",
+     "Cortei pão, cortei janta, fiz shake, voltava tudo",
+     "frase nova (E5 dos vencedores)"
+    ],
+    [
+     "Carro no estacionamento da igreja",
+     "Carro no estacionamento da academia",
+     "igreja → academia"
+    ]
+   ]
+  },
+  {
+   "id": "B8",
+   "funcao": "mentora-chega",
+   "tipo": "adaptar",
+   "original": "Aí liguei pra minha prima Sônia. Ela mora em Brasília, é capelã e há vinte anos acompanha pessoas que tão no fim da vida. Ela falou pra eu não arrumar mala nenhuma porque ela ia pegar a estrada e vir pra cá naquela noite.",
+   "novo_A": "Aí liguei pra minha prima Sônia. Ela mora em Brasília, é personal e há vinte anos acompanha mulheres que travaram no próprio corpo. Ela falou pra eu não arrumar mala nenhuma porque ela ia pegar a estrada e vir pra cá naquela noite.",
+   "porque_A": "Prima capelã vira prima personal; mesmo papel de mentora.",
+   "raciocinio_A": "A prima é a mentora ('eu já estive onde você está'). Capelã que acompanha quem está no fim da vida vira personal que acompanha mulheres travadas no corpo, igual à Simone dos vencedores. O papel e o 'vou pegar a estrada' ficam.",
+   "duvida_A": "Dei a ela uma credencial nova (personal). Na nossa oferta a mentora nunca é médica; a médica só é citada. Está dentro da regra.",
+   "novo_B": "Aí liguei pra minha prima Sônia. Ela mora em Brasília, é enfermeira e há vinte anos acompanha pessoas que tão no fim da vida. Ela falou pra eu não arrumar mala nenhuma porque ela ia pegar a estrada e vir pra cá naquela noite.",
+   "porque_B": "Capelã virou enfermeira. O resto é igual.",
+   "raciocinio_B": "Troca mínima de credencial: quem acompanha gente no fim da vida continua sendo da área da saúde.",
+   "duvida_B": "'Enfermeira' pode confundir com 'a médica' que explica? O texto diz 'uma médica me explicou'."
+  },
+  {
+   "id": "B9",
+   "funcao": "mecanismo",
+   "tipo": "trocar",
+   "original": "Na terceira noite, ela abriu o Bible Chat no meu celular e contou ali o que tinha acontecido comigo. Depois falou: \"As mulheres que eu acompanho, que perdoaram quem mais fez mal pra elas, não são mais santas que você. Elas leem a palavra de Deus todo dia. Você cuida de todo mundo na igreja há vinte anos, mas parou de ler pra você mesma.\" Eu falei: \"Sônia, meu marido tá dormindo com a minha irmã. Eu preciso é de um advogado, não de um aplicativo.\" Ela respondeu: \"Essa raiva tá fazendo mal pra você. E ficar olhando Facebook dela não vai fazer isso parar. Você precisa ouvir Deus todo dia.\"",
+   "novo_A": "Na terceira noite, ela sentou comigo na cozinha e eu contei tudo: a festa, a dieta, a academia, o Facebook da minha irmã. Ela falou: \"Prima, eu já tive exatamente onde você tá. E não era isso, não.\" \"Era o quê?\" \"A insulina. Uma médica me explicou. Ela é que nem uma chave. Quando ela vive alta, ela tranca a gordura lá dentro e não deixa sair. Pode cortar o que for que o corpo continua segurando. Não é falta de disciplina, é pura biologia. Você cuida de todo mundo há vinte anos, mas ninguém te explicou isso.\" Eu falei: \"Sônia, meu marido tá dormindo com a minha irmã. Eu preciso é de um advogado, não de uma vitamina.\" Ela respondeu: \"O advogado resolve o papel. Mas quem tá se destruindo aqui é você. E ficar olhando Facebook dela não vai fazer isso parar. Você precisa cuidar de você, todo dia.\"",
+   "porque_A": "Bible Chat/Deus viram mecanismo da insulina (literal de blocos-fixos). Advogado vs vitamina mantém o conflito.",
+   "raciocinio_A": "Troca principal. O original tinha: prima apresenta o app → protagonista objeta ('preciso de advogado, não de aplicativo') → prima responde. Mantive os três passos. Onde ela dizia 'leia a palavra de Deus', entra o mecanismo da chave, literal. A objeção virou 'não de uma vitamina'.",
+   "duvida_A": "Reaproveitei a fala 'cuida de todo mundo há vinte anos' da prima do original como fecho do mecanismo. Ficou longo; é o bloco com mais risco de soar pesado.",
+   "novo_B": "Na terceira noite, ela sentou comigo na cozinha e eu contei tudo o que tinha acontecido comigo. Depois falou: \"As mulheres que eu acompanho, que travaram no corpo, não são mais fracas que você. Elas só descobriram a causa: a insulina. Uma médica me explicou. Ela é que nem uma chave. Quando ela vive alta, ela tranca a gordura lá dentro e não deixa sair. Pode cortar o que for que o corpo continua segurando. Não é falta de disciplina, é pura biologia. Você cuida de todo mundo na igreja há vinte anos, mas parou de cuidar de você mesma.\" Eu falei: \"Sônia, meu marido tá dormindo com a minha irmã. Eu preciso é de um advogado, não de uma vitamina.\" Ela respondeu: \"Esse peso tá fazendo mal pra você. E ficar olhando Facebook dela não vai fazer isso parar. Você precisa cuidar de você todo dia.\"",
+   "porque_B": "Mesma sequência do original (apresenta, objeta, responde). Mecanismo literal onde era o app. Advogado contra 'vitamina'.",
+   "raciocinio_B": "Troquei 'perdoaram' por 'travaram no corpo', 'palavra de Deus' pelo mecanismo da chave e 'ouvir Deus todo dia' por 'cuidar de você todo dia'.",
+   "duvida_B": "'Você cuida de todo mundo na igreja há vinte anos' mantém a igreja, como no original."
+  },
+  {
+   "id": "B10",
+   "funcao": "solucao-teste",
+   "tipo": "trocar",
+   "original": "O Bible Chat me mostrou um versículo: \"Até um amigo íntimo, em quem eu confiava e que partilhava do meu pão, voltou-se contra mim.\" Salmo 41, versículo 9. Alguém tinha escrito aquilo há três mil anos e parecia que tava contando a festa da minha irmã. A Sônia me pediu pra abrir o aplicativo toda manhã, durante seis semanas, e antes de mandar aquela mensagem, contar ali no chat o que eu tava sentindo.",
+   "novo_A": "Aí ela me explicou o que fazer: \"Três coisas de cinco reais do mercado, batidas no liquidificador, de manhã e pronto. A médica chama de segredo da insulina. Só que a medida certa muda de corpo pra corpo. Tem um teste que mostra a sua.\" \"Só isso? E dá trabalho?\" \"Menos trabalho que passar um café.\" Eu fiquei olhando pra ela. Eu tinha gastado uma fortuna em dieta e academia, e a resposta cabia no liquidificador. A Sônia me mandou o link do teste, de graça. Eu respondi umas perguntas e recebi a minha medida. Ela me pediu pra tomar toda manhã, durante seis semanas, e antes de mandar aquela mensagem, ligar pra ela e contar o que eu tava sentindo.",
+   "porque_A": "Versículo vira solução literal + teste gratuito. Seis semanas e o pedido de ligar antes da mensagem mantidos.",
+   "raciocinio_A": "Entra a solução literal, o 'menos trabalho que passar um café' e o teste gratuito, no ponto em que o original mostrava o primeiro versículo. O versículo tinha uma função emocional ('parecia que tava contando a festa da minha irmã'). Troquei por 'a resposta cabia no liquidificador' pra manter uma reação de identificação.",
+   "duvida_A": "Mantive 'seis semanas' do original. Nossa oferta fala em protocolo de 21 dias. O criativo não cita o protocolo, mas as 6 semanas podem confundir. Manter o arco ou encurtar?",
+   "novo_B": "Eu perguntei o que eu tinha que fazer. \"Três coisas de cinco reais do mercado, batidas no liquidificador, de manhã e pronto. A médica chama de segredo da insulina. Só que a medida certa muda de corpo pra corpo. Tem um teste que mostra a sua.\" \"Só isso? E dá trabalho?\" \"Menos trabalho que passar um café.\" Eu ouvi aquilo e parecia que ela tava contando a minha vida inteira de dieta. A Sônia me mandou o link do teste, de graça. Me pediu pra tomar toda manhã, durante seis semanas, e antes de mandar aquela mensagem, me ligar e contar o que eu tava sentindo.",
+   "porque_B": "Solução literal e teste. O versículo virou 'parecia que ela tava contando a minha vida de dieta'. Seis semanas e o pedido de ligar mantidos.",
+   "raciocinio_B": "Mesma ordem do original: o que fazer, reação de identificação, pedido das seis semanas.",
+   "duvida_B": "Seis semanas contra 21 dias, igual à A."
+  },
+  {
+   "id": "B11",
+   "funcao": "progressao",
+   "tipo": "adaptar",
+   "original": "Na primeira semana, toda manhã tinha um versículo e uma leitura curtinha sobre o que eu tava passando. E eu parei de abrir o Facebook da minha irmã assim que acordava. Na segunda semana, quase mandei aquela mensagem de madrugada. Abri o Bible Chat e escrevi: \"Eu quero que todo mundo saiba o que eles fizeram comigo.\" A resposta veio com Romanos 12, versículo 21: \"Não se deixe vencer pelo mal, mas vença o mal com o bem.\" O aplicativo me ajudou a fazer uma oração, uma frase de cada vez. Eu apaguei a mensagem e dormi. Na terceira semana, li a história de José. Os próprios irmãos tinham vendido ele. Anos depois, ele disse: \"Vocês planejaram o mal contra mim, mas Deus o planejou para o bem.\" Gênesis 50, versículo 20. Eu chorei ali mesmo, encostada na pia da cozinha. Na quarta semana, minha irmã mandou mensagem e bem debaixo do nome dela, na tela bloqueada do meu celular, tava o versículo: \"Parem de lutar e saibam que eu sou Deus.\" Salmo 46, versículo 10. Eu não respondi e não senti ódio dela. Na quinta semana, voltei a cantar no coral. Na sexta, comecei a rir de novo.",
+   "novo_A": "Na primeira semana, a primeira coisa que eu percebi foi a barriga desinchando, sem passar fome, sem mudar o meu prato. E eu parei de abrir o Facebook da minha irmã assim que acordava. Na segunda semana, quase mandei aquela mensagem de madrugada. Liguei pra Sônia e falei: \"Eu quero que todo mundo saiba o que eles fizeram comigo.\" Ela ficou comigo no telefone, uma frase de cada vez, e disse: \"Se amanhã você ainda quiser mandar, eu mesma mando junto com você.\" Eu apaguei a mensagem e dormi. Na terceira semana, aquela calça que eu evitava há anos fechou sem eu precisar deitar na cama. Eu chorei ali mesmo, encostada na pia da cozinha. Na quarta semana, minha irmã mandou mensagem e bem debaixo do nome dela, na tela bloqueada do meu celular, tava a minha foto de fundo: eu, de calça jeans, sorrindo, tirada naquela manhã. Eu não respondi e não senti ódio dela. Na quinta semana, voltei a usar os vestidos que tinham ficado anos no fundo do armário. Na sexta, comecei a rir de novo.",
+   "porque_A": "Seis semanas mantidas. Versículos viram sensação/roupa; mensagem apagada e tela bloqueada mantidas; coral vira vestidos.",
+   "raciocinio_A": "O original usa uma semana por versículo. Troquei cada versículo por uma sensação, uma cena ou uma roupa, que é a progressão que já funciona nos nossos vencedores. Os gatilhos emocionais ficam: a mensagem quase enviada, o choro na pia, a mensagem da irmã na tela, o riso na semana 6.",
+   "duvida_A": "Detalhes visuais novos (calça fechando sem deitar na cama, foto de fundo no celular) são meus. Na semana 2, quem acalma é a prima ao telefone, no lugar do app.",
+   "novo_B": "Na primeira semana, toda manhã eu tomava a minha vitamina e a barriga foi desinchando, sem passar fome, sem mudar o meu prato. E eu parei de abrir o Facebook da minha irmã assim que acordava. Na segunda semana, quase mandei aquela mensagem de madrugada. Liguei pra Sônia e falei: \"Eu quero que todo mundo saiba o que eles fizeram comigo.\" A resposta dela veio calma, uma frase de cada vez: \"Não manda agora. Se amanhã você ainda quiser, a gente manda.\" Eu apaguei a mensagem e dormi. Na terceira semana, aquela calça que eu evitava há anos fechou. Eu chorei ali mesmo, encostada na pia da cozinha. Na quarta semana, minha irmã mandou mensagem e bem debaixo do nome dela, na tela bloqueada do meu celular, tava a foto que eu tinha tirado pra mim: eu, de calça jeans, sorrindo. Eu não respondi e não senti ódio dela. Na quinta semana, voltei a cantar no coral. Na sexta, comecei a rir de novo.",
+   "porque_B": "Uma semana por vez, como no original. Versículos viram sensação e roupa; mensagem, tela bloqueada e coral mantidos.",
+   "raciocinio_B": "Cada semana do original tem equivalente direto. O coral fica porque não toca na solução.",
+   "duvida_B": "A semana 3 ficou curta (sem a história de José). Quer um beat a mais?",
+   "mapa_A": [
+    [
+     "Sem 1: versículo e leitura; para de abrir o Facebook dela",
+     "Barriga desinchando, sem fome; para de abrir o Facebook dela",
+     "sensação, igual aos vencedores"
+    ],
+    [
+     "Sem 2: quase manda a mensagem; app responde com Romanos 12:21",
+     "Quase manda; liga pra Sônia, que acalma",
+     "app → prima"
+    ],
+    [
+     "Sem 3: história de José; chora na pia",
+     "Calça que evitava fecha; chora na pia",
+     "versículo → roupa"
+    ],
+    [
+     "Sem 4: irmã manda mensagem, versículo na tela bloqueada",
+     "Irmã manda mensagem, foto de fundo dela de calça jeans",
+     "versículo → foto"
+    ],
+    [
+     "Sem 5: volta a cantar no coral",
+     "Volta a usar vestidos do fundo do armário",
+     "coral → roupa"
+    ],
+    [
+     "Sem 6: volta a rir",
+     "igual",
+     "mantido"
+    ]
+   ]
+  },
+  {
+   "id": "B12",
+   "funcao": "climax",
+   "tipo": "manter",
+   "original": "No aniversário da minha mãe, chamei as mesmas trinta pessoas lá em casa. Eu tava calma, tinha descansado e todo mundo reparou. Aí o Renato entrou com a Patrícia, olhou pra mim e: \"Vivi, você tá diferente. O que aconteceu com você?\" Entreguei um prato pra minha irmã e falei: \"Tem comida pra todo mundo e espero que vocês encontrem paz.\" Sair dali me fez mais bem do que gritar com os dois.",
+   "novo_A": "No aniversário da minha mãe, chamei as mesmas trinta pessoas lá em casa. Eu tava leve, tinha descansado e todo mundo reparou. Aí o Renato entrou com a Patrícia, olhou pra mim e: \"Vivi, você tá diferente. O que aconteceu com você?\" Entreguei um prato pra minha irmã e falei: \"Tem comida pra todo mundo e espero que vocês encontrem paz.\" Sair dali me fez mais bem do que gritar com os dois.",
+   "porque_A": "'calma' virou 'leve'.",
+   "raciocinio_A": "Clímax da história, onde o marido repara e ela responde com dignidade ('espero que vocês encontrem paz'). Só troquei 'calma' por 'leve' pra encaixar o corpo.",
+   "duvida_A": "Nenhuma. O original já tinha a estrutura dos nossos vencedores (a festa, o marido repara, a virada).",
+   "novo_B": "No aniversário da minha mãe, chamei as mesmas trinta pessoas lá em casa. Eu tava leve, tinha descansado e todo mundo reparou. Aí o Renato entrou com a Patrícia, olhou pra mim e: \"Vivi, você tá diferente. O que aconteceu com você?\" Entreguei um prato pra minha irmã e falei: \"Tem comida pra todo mundo e espero que vocês encontrem paz.\" Sair dali me fez mais bem do que gritar com os dois.",
+   "porque_B": "Igual à A: 'calma' virou 'leve'.",
+   "raciocinio_B": "Já era a estrutura dos nossos vencedores.",
+   "duvida_B": "Nenhuma."
+  },
+  {
+   "id": "B13",
+   "funcao": "prova-terceiro",
+   "tipo": "adaptar",
+   "original": "Minha prima Lígia me encontrou no quintal, perto do portão. Ela falou: \"Seja lá o que você tá fazendo, eu também preciso. Eu vivo com raiva.\" Eu falei que também me sentia assim e ela baixou o Bible Chat ali mesmo.",
+   "novo_A": "Minha prima Lígia me encontrou no quintal, perto do portão. Ela falou: \"Seja lá o que você tá fazendo, eu também preciso. Eu vivo me escondendo nas fotos.\" Eu falei que também me sentia assim, mandei o link do teste e ela fez ali mesmo, no celular.",
+   "porque_A": "Lígia pede o mesmo; baixar o app vira fazer o teste.",
+   "raciocinio_A": "Prova de terceiros: outra mulher pede o mesmo. 'Baixou o app' virou 'fez o teste', que é o gesto da nossa oferta. A fala 'eu vivo com raiva' virou 'eu vivo me escondendo nas fotos'.",
+   "duvida_A": "Nenhuma relevante.",
+   "novo_B": "Minha prima Lígia me encontrou no quintal, perto do portão. Ela falou: \"Seja lá o que você tá fazendo, eu também preciso. Eu vivo me escondendo.\" Eu falei que também me sentia assim, mandei o link do teste e ela fez ali mesmo.",
+   "porque_B": "'Com raiva' virou 'me escondendo'; 'baixou o app' virou 'mandei o link do teste'.",
+   "raciocinio_B": "Troca mínima de dor e de gesto.",
+   "duvida_B": "Nenhuma."
+  },
+  {
+   "id": "B14",
+   "funcao": "fechamento-talvez",
+   "tipo": "adaptar",
+   "original": "A mulher cheia de raiva que ele deixou naquela casa não era quem eu era de verdade. Era o que vinte anos sem ler a palavra de Deus tinha feito comigo. E quando voltei a ler toda manhã, voltei a me sentir eu mesma. Talvez alguém da sua própria família tenha machucado você. Ou talvez você cuide de todo mundo e ninguém cuide de você. Você não é fraca, você tá cansada e não tem lido a palavra de Deus.",
+   "novo_A": "A mulher cansada que ele deixou naquela casa não era quem eu era de verdade. Era o que vinte anos de dieta que nunca funcionou e de insulina alta tinham feito comigo. E quando comecei a tomar toda manhã, voltei a me sentir eu mesma. Talvez alguém da sua própria família tenha machucado você. Ou talvez você cuide de todo mundo e ninguém cuide de você. Você não é fraca, nem preguiçosa, você tá cansada e ninguém te explicou o que trava o seu corpo.",
+   "porque_A": "Raiva/palavra de Deus viram cansaço/insulina. Os 'Talvez' mantidos.",
+   "raciocinio_A": "Mantive a estrutura do fechamento: 'a mulher que ele deixou não era quem eu era', depois os 'Talvez' que falam com o espectador. Troquei a causa (20 anos sem ler a Bíblia → 20 anos de dieta que não funciona e insulina alta). 'Você tá cansada e ninguém te explicou' retoma a culpa saindo dela, igual ao mecanismo.",
+   "duvida_A": "Acrescentei 'nem preguiçosa'. A segunda causa seria um erro; aqui só repeti a insulina.",
+   "novo_B": "A mulher escondida que ele deixou naquela casa não era quem eu era de verdade. Era o que vinte anos sem entender o meu corpo tinham feito comigo. E quando comecei a tomar toda manhã, voltei a me sentir eu mesma. Talvez alguém da sua própria família tenha machucado você. Ou talvez você cuide de todo mundo e ninguém cuide de você. Você não é fraca, você tá cansada e ninguém te explicou o que trava o seu corpo.",
+   "porque_B": "Mesma estrutura. Causa: 'sem ler a palavra de Deus' virou 'sem entender o meu corpo'.",
+   "raciocinio_B": "Todas as frases mantidas; só a causa e a conclusão mudam.",
+   "duvida_B": "Nenhuma."
+  },
+  {
+   "id": "B15",
+   "funcao": "fixo-cta",
+   "tipo": "trocar",
+   "original": "Foi isso que o Bible Chat fez por mim. Ele te dá um versículo e uma leitura toda manhã. Um versículo na tela bloqueada o dia inteiro e um lugar pra contar tudo no meio da madrugada. Toca no botão aqui embaixo e começa a leitura de hoje. Pra mim, foi só isso. Parem de lutar e saibam que eu sou Deus.",
+   "novo_A": "Foi por isso que eu comecei o segredo da insulina. Três coisas de cinco reais, batidas de manhã, na medida certa do seu corpo. Sem academia, sem passar fome, sem mudar o prato. Se você também quer cuidar do seu corpo de um jeito mais simples, clique em saiba mais e faça o teste gratuito pra descobrir a sua medida. Pra mim, foi só isso. Parem de lutar contra o seu corpo.",
+   "porque_A": "Fechamento e CTA literais da oferta. Última frase mantém o eco do original (parem de lutar).",
+   "raciocinio_A": "Bloco fixo da oferta, literal: 'Foi por isso que eu comecei o segredo da insulina...' e o CTA do teste gratuito. A última frase ecoa o 'parem de lutar' do original.",
+   "duvida_A": "O original termina com o versículo. Os vencedores terminam com uma frase de assinatura da história (ex.: 'Seu vestido tá esperando'). 'Parem de lutar contra o seu corpo' é uma ponte entre os dois. Serve?",
+   "novo_B": "Foi por isso que eu comecei o segredo da insulina. Três coisas de cinco reais, batidas de manhã, na medida certa do seu corpo. Sem academia, sem passar fome, sem mudar o prato. Se você também quer cuidar do seu corpo de um jeito mais simples, clique em saiba mais e faça o teste gratuito pra descobrir a sua medida. Pra mim, foi só isso. Parem de lutar contra o seu corpo.",
+   "porque_B": "Bloco fixo e CTA literais da oferta.",
+   "raciocinio_B": "Igual à A.",
+   "duvida_B": "Mesma dúvida da A sobre a última frase."
+  }
+ ],
+ "termos_universo": [
+  "pastor",
+  "igreja",
+  "coral"
+ ]
+}

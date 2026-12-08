@@ -1,0 +1,5 @@
+# Cada linha tem que aparecer no roteiro novo (case-insensitive, ignora pontuação).
+# Garantem que mecanismo e solução da nossa oferta entraram.
+segredo da insulina
+tranca a gordura
+biologia
